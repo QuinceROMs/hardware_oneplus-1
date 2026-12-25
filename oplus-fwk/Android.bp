@@ -12,4 +12,5 @@ java_library {
         "src/**/*.aidl",
         "src/**/*.java",
     ],
+    libs: ["unsupportedappusage"],
 }
