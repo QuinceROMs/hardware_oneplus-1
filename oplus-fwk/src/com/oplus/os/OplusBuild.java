@@ -1,5 +1,6 @@
 package com.oplus.os;
 
+import android.compat.annotation.UnsupportedAppUsage;
 import android.content.Context;
 import android.os.Build;
 import android.os.SystemProperties;
@@ -37,6 +38,7 @@ public class OplusBuild {
 
     public static class VERSION {
         public static final String RELEASE = "V12.1";
+        @UnsupportedAppUsage
         public static final int SDK_VERSION = getOplusOSVERSION();
         public static final int SDK_SUB_VERSION = 19;
     }

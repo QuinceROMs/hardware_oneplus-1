@@ -1,5 +1,6 @@
 package com.oplus.osense.eventinfo;
 
+import android.compat.annotation.UnsupportedAppUsage;
 import android.os.Bundle;
 import android.os.Parcel;
 import android.os.Parcelable;
@@ -9,6 +10,7 @@ public class OsenseConfig implements Parcelable {
     private int mEventType;
     private Bundle mExtra;
 
+    @UnsupportedAppUsage
     public OsenseConfig(int eventType, Bundle extra) {
         this.mEventType = eventType;
         this.mExtra = extra;
