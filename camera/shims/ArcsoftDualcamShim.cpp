@@ -3,8 +3,8 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
-// The ArcSoft dual camera libraries filter their buffers with NEON loops that
-// load whole vectors, so they read a few bytes past the end of an allocation.
+// The ArcSoft camera libraries filter their buffers with NEON loops that load
+// whole vectors, so they read a few bytes past the end of an allocation.
 // Scudo places large allocations right before a guard page, which turns that
 // read into a SIGSEGV. Pad every allocation these libraries make.
 
